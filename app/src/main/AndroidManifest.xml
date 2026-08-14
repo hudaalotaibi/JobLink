@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Job">
+        <activity
+            android:name=".SettingsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".SavedJobsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".EditJobActivity"
+            android:exported="false" />
+        <activity
+            android:name=".MyJobsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".EditEmployerProfileActivity"
+            android:exported="false" />
+        <activity
+            android:name=".EditJobSeekerProfileActivity"
+            android:exported="false" />
+        <activity
+            android:name=".EmployerProfileActivity"
+            android:exported="false" />
+        <activity
+            android:name=".JobSeekerProfileActivity"
+            android:exported="false" />
+        <activity
+            android:name=".EmployerApplicationsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".MyApplicationsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".JobDetailsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".JobListActivity"
+            android:exported="false" />
+        <activity
+            android:name=".AddJobActivity"
+            android:exported="false" />
+        <activity
+            android:name=".JobSeekerRegisterActivity"
+            android:exported="false" />
+        <activity
+            android:name=".JobSeekerLoginActivity"
+            android:exported="false" />
+        <activity
+            android:name=".EmployerRegisterActivity"
+            android:exported="false" />
+        <activity android:name=".JobSeekerHomeActivity" />
+        <activity android:name=".EmployerHomeActivity" />
+        <activity
+            android:name=".EmployerLoginActivity"
+            android:exported="false" />
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+
+</manifest>

@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="My Profile"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="24dp" />
+
+        <TextView
+            android:id="@+id/tvFullName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Full Name"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="12dp" />
+
+        <TextView
+            android:id="@+id/tvEmail"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Email"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:id="@+id/tvPhone"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Phone"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:id="@+id/tvJobTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Job Title"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:id="@+id/tvSpecialization"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Specialization"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:id="@+id/tvSkills"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Skills"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:id="@+id/tvExperience"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Experience"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:id="@+id/tvEducation"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Education"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:id="@+id/tvUniversity"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="University"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:id="@+id/tvBio"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Bio"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:id="@+id/tvLinkedIn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="LinkedIn"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:id="@+id/tvGitHub"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="GitHub"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:id="@+id/tvPortfolio"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Portfolio"
+            android:layout_marginBottom="24dp" />
+        <TextView
+            android:id="@+id/tvCareerLevel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Career Level"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:id="@+id/tvCity"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="City"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:id="@+id/tvCountry"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Country"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:id="@+id/tvExpectedSalary"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Expected Salary"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:id="@+id/tvFieldOfStudy"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Field of Study"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:id="@+id/tvGraduationYear"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Graduation Year"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:id="@+id/tvJobType"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Job Type"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:id="@+id/tvPreferredLocation"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Preferred Location"
+            android:layout_marginBottom="24dp" />
+
+        <Button
+            android:id="@+id/btnEditProfile"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Edit Profile" />
+
+        <Button
+            android:id="@+id/btnLogout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Logout"
+            android:layout_marginTop="12dp" />
+
+    </LinearLayout>
+
+</ScrollView>

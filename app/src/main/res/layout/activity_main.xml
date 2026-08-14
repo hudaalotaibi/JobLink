@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <!-- Toolbar -->
+    <include
+        layout="@layout/app_bar" />
+
+    <!-- Centered Content -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="JobLink"
+            android:textSize="32sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="12dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Choose your account type"
+            android:textSize="18sp"
+            android:layout_marginBottom="40dp" />
+
+        <Button
+            android:id="@+id/btnJobSeeker"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Job Seeker"
+            android:textSize="16sp"
+            android:layout_marginBottom="16dp" />
+
+        <Button
+            android:id="@+id/btnEmployer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Employer"
+            android:textSize="16sp" />
+
+    </LinearLayout>
+
+</LinearLayout>

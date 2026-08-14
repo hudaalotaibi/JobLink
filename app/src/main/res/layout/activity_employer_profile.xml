@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <include
+        layout="@layout/app_bar" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="24dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Company Profile"
+                android:textSize="28sp"
+                android:textStyle="bold"
+                android:layout_marginBottom="24dp" />
+
+            <TextView
+                android:id="@+id/tvCompanyName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Company Name"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:layout_marginBottom="12dp" />
+
+            <TextView
+                android:id="@+id/tvCompanyDescription"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Company Description"
+                android:layout_marginBottom="8dp" />
+
+            <TextView
+                android:id="@+id/tvCompanySize"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Company Size"
+                android:layout_marginBottom="8dp" />
+
+            <TextView
+                android:id="@+id/tvCompanyType"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Company Type"
+                android:layout_marginBottom="8dp" />
+
+            <TextView
+                android:id="@+id/tvContactPerson"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Contact Person"
+                android:layout_marginBottom="8dp" />
+
+            <TextView
+                android:id="@+id/tvCountry"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Country"
+                android:layout_marginBottom="8dp" />
+
+            <TextView
+                android:id="@+id/tvCity"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="City"
+                android:layout_marginBottom="8dp" />
+
+            <TextView
+                android:id="@+id/tvEmail"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Email"
+                android:layout_marginBottom="8dp" />
+
+            <TextView
+                android:id="@+id/tvPhone"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Phone"
+                android:layout_marginBottom="8dp" />
+
+            <TextView
+                android:id="@+id/tvIndustry"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Industry"
+                android:layout_marginBottom="8dp" />
+
+            <TextView
+                android:id="@+id/tvHiringPreferences"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Hiring Preferences"
+                android:layout_marginBottom="8dp" />
+
+            <TextView
+                android:id="@+id/tvNumberOfEmployees"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Number of Employees"
+                android:layout_marginBottom="8dp" />
+
+            <TextView
+                android:id="@+id/tvLinkedIn"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="LinkedIn"
+                android:layout_marginBottom="8dp" />
+
+            <TextView
+                android:id="@+id/tvWebsite"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Website"
+                android:layout_marginBottom="24dp" />
+
+            <Button
+                android:id="@+id/btnEditProfile"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Edit Profile" />
+
+            <Button
+                android:id="@+id/btnLogout"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:text="Logout" />
+
+        </LinearLayout>
+
+    </ScrollView>
+
+</LinearLayout>

@@ -1,0 +1,12 @@
+/build
+.idea/
+# Firebase
+google-services.json
+
+# Android Studio
+local.properties
+
+# Signing keys
+*.jks
+*.keystore
+key.properties
